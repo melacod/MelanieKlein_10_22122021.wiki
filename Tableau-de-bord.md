@@ -34,3 +34,7 @@ Alors j'arrive sur la page "Agenda" et je peux voir mes prochains rendez-vous / 
 Etant donné que je suis sur la page de tableau de bord
 
 Alors une information textuelle apparait avec le nombre de message non-lus 
+
+# Cas d'utilisations
+
+![Cas d'utilisations - Tableau de bord](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/cas-d-utilisations_tableau-de-bord.png)
