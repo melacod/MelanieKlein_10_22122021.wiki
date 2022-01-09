@@ -14,6 +14,12 @@ Leur objectif est de permettre à tout élève, où qu’il soit, d’avoir acc�
 * [Tâches](https://github.com/melacod/MelanieKlein_10_22122021/wiki/T%C3%A2ches)
 * [Chat](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Chat)
 
-**Communication entre les pages de l'application**
+# Communication entre les pages de l'application
 
 ![Communication entre les pages de l'application](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/communication-pages-application.png)
+
+# Solution technique
+
+**Front-end** : application développée en React avec utilisation de TypeScript et SASS. Communication avec le back-end via une API REST.
+
+**Back-end** : application développée en Java avec une base de données Postgresql. Exposition d'une API REST pour le front-end.
