@@ -13,7 +13,7 @@ Alors mes différentes tâches apparaissent à gauche de l'écran dans la sectio
 ## En tant qu'utilisateur ("élève ou enseignant"), je veux voir le détail de toutes mes tâches :
 Etant donné que je suis sur la page de tableau de bord
 
-Quand je clique sur le bouton "Tâches" dans le menu du haut ou sur le bouton "Voir plus" en dessous de la section "Mes tâches"
+Quand je clique sur le bouton "Voir plus" en dessous de la section "Mes tâches"
 
 Alors j'arrive sur la page "Mes tâches" avec toutes mes tâches à réaliser
 
@@ -25,6 +25,12 @@ Alors mes prochains rendez-vous / événements apparaissent à droite de l'écra
 ## En tant qu'utilisateur ("élève ou enseignant"), je veux voir le détail de tous mes prochains rendez-vous / évènements :
 Etant donné que je suis sur la page de tableau de bord
 
-Quand je clique sur le bouton "Agenda" dans le menu du haut ou sur le bouton "Voir plus" en dessous de la section "Evénements de la semaine"
+Quand je clique sur le bouton "Voir plus" en dessous de la section "Evénements de la semaine"
 
 Alors j'arrive sur la page "Agenda" et je peux voir mes prochains rendez-vous / événements de manière décroissante (des plus urgentes au moins urgentes)
+
+## En tant qu'utilisateur ("élève ou enseignant"), je veux savoir le nombre de mes messages non lus :
+
+Etant donné que je suis sur la page de tableau de bord
+
+Alors une information textuelle apparait avec le nombre de message non-lus 
