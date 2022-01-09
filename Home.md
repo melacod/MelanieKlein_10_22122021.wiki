@@ -13,3 +13,5 @@ Leur objectif est de permettre à tout élève, où qu’il soit, d’avoir acc�
 * [Agenda](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Agenda)
 * [Tâches](https://github.com/melacod/MelanieKlein_10_22122021/wiki/T%C3%A2ches)
 * [Chat](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Chat)
+
+**Communication entre les pages de l'application**
