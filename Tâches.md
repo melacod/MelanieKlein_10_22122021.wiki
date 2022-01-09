@@ -33,3 +33,6 @@ Quand je clique sur le bouton supprimer à droite du titre de la tâche
 
 Alors la tâche est supprimée et les participants sont avertis par email de la suppression de la tâche
 
+# Cas d'utilisations
+
+![Cas d'utilisations - Tâches](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/cas-d-utilisations_taches.png)
