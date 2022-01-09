@@ -18,3 +18,7 @@ Etant donné que je suis connecté à n'importe quelle page de l'application
 Quand je clique sur le bouton "Se déconnecter"
 
 Alors je suis déconnecté de l'application et la page de connexion s'affiche
+
+# Cas d'utilisations
+
+![Cas d'utilisations - Connexion](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/cas-d-utilisations_connexion.png)
