@@ -7,7 +7,9 @@ Leur objectif est de permettre à tout élève, où qu’il soit, d’avoir acc�
 # Maquette de l'application (réalisée avec [figma](https://www.figma.com))
 * [Maquette Learn@Home](https://www.figma.com/file/0dlyU7MYcflz3z5PDckJla/Learn%40Home?node-id=0%3A1)
 
-**Pages de l'application**
+# Pages de l'application
+
+Liste des pages
 * [Inscription](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Inscription)
 * [Réinitialisation du mot de passe](https://github.com/melacod/MelanieKlein_10_22122021/wiki/R%C3%A9initialisation-du-mot-de-passe)
 * [Connexion](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Connexion)
@@ -16,7 +18,7 @@ Leur objectif est de permettre à tout élève, où qu’il soit, d’avoir acc�
 * [Tâches](https://github.com/melacod/MelanieKlein_10_22122021/wiki/T%C3%A2ches)
 * [Chat](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Chat)
 
-# Communication entre les pages de l'application
+Communication entre les pages de l'application
 
 ![Communication entre les pages de l'application](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/communication-pages-application.png)
 
