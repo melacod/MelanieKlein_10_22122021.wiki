@@ -4,10 +4,10 @@ Learn@Home est une association qui met en relation des enfants en difficulté sc
 
 Leur objectif est de permettre à tout élève, où qu’il soit, d’avoir accès à un soutien scolaire à distance.
 
-# Maquette de l'application (réalisée avec [figma](https://www.figma.com))
+## Maquette de l'application (réalisée avec [figma](https://www.figma.com))
 * [Maquette Learn@Home](https://www.figma.com/file/0dlyU7MYcflz3z5PDckJla/Learn%40Home?node-id=0%3A1)
 
-# Pages de l'application
+## Pages de l'application
 
 Liste des pages
 * [Inscription](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Inscription)
@@ -22,12 +22,12 @@ Communication entre les pages de l'application
 
 ![Communication entre les pages de l'application](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/communication-pages-application.png)
 
-# Proposition d'une solution technique
+## Proposition d'une solution technique
 
 **Front-end** : application développée en React avec utilisation de TypeScript et SASS. Communication avec le back-end via une API REST.
 
 **Back-end** : application développée en Java avec une base de données Postgresql. Exposition d'une API REST pour le front-end.
 
-# Cas d'utilisations (réalisés avec [draw.io](https://app.diagrams.net/))
+## Cas d'utilisations (réalisés avec [draw.io](https://app.diagrams.net/))
 
 ![Cas d'utilisations - Tous](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/cas-d-utilisations.png)
