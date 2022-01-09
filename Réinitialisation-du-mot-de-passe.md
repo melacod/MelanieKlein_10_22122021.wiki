@@ -1,1 +1,18 @@
-e
+# Présentation
+Page permettant à un utilisateur de réinitialiser son mot de passe.
+
+# User stories
+
+## En tant qu'utilisateur ("élève ou enseignant"), je veux réinitialiser mon mot de passe:
+Etant donné que je suis sur la page de connexion, je vois un formulaire de connexion, deux boutons ("Se connecter" et "Créer un compte") et un lien "Mot de passe oublié ?"
+
+Quand je clique sur le lien "Mot de passe oublié ?".
+
+Alors j'arrive sur la page de réinitialisation du mot de passe et je vois un formulaire contenant un champs "Adresse email"
+
+## En tant qu'utilisateur ("élève ou enseignant"), je réinitialise mon mot de passe :
+Etant donné que je suis sur la page de réinitialisation du mot de passe et que je vois un formulaire contenant un champs "Adresse email"
+
+Quand je saisis une adresse email au bon format et que je clique sur le bouton "Réinitialiser mot de passe".
+
+Alors on me signale que ma demande de réinitialisation de mot de passe a bien été prise en compte et qu'un mail contenant un lien pour réinitialiser mon mot de passe me sera transmis.
