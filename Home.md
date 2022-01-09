@@ -7,4 +7,4 @@ Leur objectif est de permettre à tout élève, où qu’il soit, d’avoir acc�
 
 **Pages de l'application**
 * [Agenda](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Agenda)
-* 
+* [Tableau de bord](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Dashboard)
