@@ -3,10 +3,6 @@ Page permettant à un utilisateur de réinitialiser son mot de passe.
 
 # User stories
 
-***
-***
-***
-
 ## En tant qu'utilisateur ("élève ou enseignant"), je veux réinitialiser mon mot de passe:
 
 Etant donné que je suis sur la page de connexion, je vois un formulaire de connexion, deux boutons ("Se connecter" et "Créer un compte") et un lien "Mot de passe oublié ?"
