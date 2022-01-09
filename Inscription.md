@@ -28,4 +28,6 @@ Quand je clique sur lien "Valider mon compte"
 
 Alors j'arrive sur la page de validation de compte content un bouton "Se connecter" et où on me signale que mon compte est maintenant validé
 
-# Cas d'utilisation
+# Cas d'utilisations
+
+![Cas d'utilisations - Inscription](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/cas-d-utilisations_inscription.png)
