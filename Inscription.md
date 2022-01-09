@@ -20,3 +20,10 @@ Etant donné que je suis sur la page d'inscription avec le formulaire contenant 
 Quand je remplis correctement tous ces champs, et que j'appuie sur le bouton "Valider".
 
 Alors on me signale que ma demande d'inscription a bien été prise en compte et que je recevrai un mail pour activer mon compte (confirmer mon adresse email).
+
+## En tant qu'utilisateur ("élève ou enseignant"), je valide mon compte :
+Etant donné que je suis sur l'email reçu après mon inscription pour valider mon compte
+
+Quand je clique sur lien "Valider mon compte"
+
+Alors j'arrive sur la page de validation de compte content un bouton "Se connecter" et où on me signale que mon compte a maintenant validé
