@@ -12,4 +12,11 @@ Etant donné que je suis sur la page de connexion, je vois un formulaire de conn
 
 Quand je clique sur le bouton "Créer un compte".
 
-Alors j'arrive sur la page d'inscription et je vois un formulaire avec plusieurs champs ("Nom, Prénom", "Adresse email", "Mot de passe", "Confirmer mot de passe", une coche "Je suis un(e) élève / enseignant(e), "Niveau scolaire" et une coche "J'accepte les conditions d'Utilisation").
+Alors j'arrive sur la page d'inscription et je vois un formulaire contenant plusieurs champs ("Nom, Prénom", "Adresse email", "Mot de passe", "Confirmer mot de passe", une coche "Je suis un(e) élève / enseignant(e), "Niveau scolaire" et une coche "J'accepte les conditions d'Utilisation").
+
+## En tant qu'utilisateur ("élève ou enseignant"), je crée mon compte :
+Etant donné que je suis sur la page d'inscription avec le formulaire contenant plusieurs champs ("Nom, Prénom", "Adresse email", "Mot de passe", "Confirmer mot de passe", une coche "Je suis un(e) élève / enseignant(e), "Niveau scolaire" et une coche "J'accepte les conditions d'Utilisation").
+
+Quand je remplis correctement tous ces champs, et que j'appuie sur le bouton "Valider".
+
+Alors on me signale que ma demande d'inscription a bien été prise en compte et que je recevrai un mail pour activer mon compte (confirmer mon adresse email).
