@@ -41,3 +41,6 @@ Quand je clique sur l'icône supprimer à droite du nom de l'évènement
 
 Alors l'évènement est supprimé et les participants sont avertis par email de la suppression de cet évènement
 
+# Cas d'utilisations
+
+![Cas d'utilisations - Agenda](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/cas-d-utilisations_agenda.png)
