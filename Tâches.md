@@ -7,7 +7,7 @@ Page permettant à l'utilisateur d'avoir une vue d'ensemble sur toutes ses diff�
 
 Etant donné que je suis sur la page des tâches
 
-Alors toutes mes tâches sont affichées sur deux colonnes et triées des plus urgentes aux moins urgentes.
+Alors toutes mes tâches sont affichées et triées des plus urgentes aux moins urgentes.
 
 ## En tant qu'utilisateur ("élève ou enseignant"), je veux créer une nouvelle tâche :
 
