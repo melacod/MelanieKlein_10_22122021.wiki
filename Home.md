@@ -16,4 +16,4 @@ Leur objectif est de permettre à tout élève, où qu’il soit, d’avoir acc�
 
 **Communication entre les pages de l'application**
 
-[Communication entre les pages de l'application](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/communication-pages-application.png)
+![Communication entre les pages de l'application](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/communication-pages-application.png)
