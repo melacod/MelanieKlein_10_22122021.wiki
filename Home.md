@@ -25,3 +25,7 @@ Leur objectif est de permettre à tout élève, où qu’il soit, d’avoir acc�
 **Front-end** : application développée en React avec utilisation de TypeScript et SASS. Communication avec le back-end via une API REST.
 
 **Back-end** : application développée en Java avec une base de données Postgresql. Exposition d'une API REST pour le front-end.
+
+# Cas d'utilisations
+
+![Cas d'utilisations - Tous](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/cas-d-utilisations.png)
