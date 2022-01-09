@@ -23,7 +23,7 @@ Etant donné que je suis sur la fenêtre modale de création d'une nouvelle tâc
 
 Quand je remplis correctement tous les champs et je clique sur le bouton Valider
 
-Alors une nouvelle tâche apparait dans "Liste de mes tâches" ainsi que dans la liste des tâches des utilisateurs participants à cette tâche
+Alors une nouvelle tâche apparait dans "Liste de mes tâches" ainsi que dans la liste des tâches des utilisateurs participants à cette tâche. Une notification email est envoyée à tous les participants à cette nouvelle tâche.
 
 ## En tant qu'utilisateur ("élève ou enseignant"), je veux supprimer une tâche existante :
 
