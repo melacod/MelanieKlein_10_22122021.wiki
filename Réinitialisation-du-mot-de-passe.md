@@ -12,6 +12,7 @@ Quand je clique sur le lien "Mot de passe oublié ?".
 Alors j'arrive sur la page de réinitialisation du mot de passe et je vois un formulaire contenant un champs "Adresse email"
 
 ***
+***
 
 ## En tant qu'utilisateur ("élève ou enseignant"), je demande la réinitialisation de mon mot de passe :
 
@@ -21,6 +22,8 @@ Quand je saisis une adresse email au bon format et que je clique sur le bouton "
 
 Alors on me signale que ma demande de réinitialisation de mot de passe a bien été prise en compte et qu'un mail contenant un lien pour réinitialiser mon mot de passe me sera transmis.
 
+***
+***
 ***
 
 ## En tant qu'utilisateur ("élève ou enseignant"), je valide la réinitialisation de mon nouveau mot de passe :
