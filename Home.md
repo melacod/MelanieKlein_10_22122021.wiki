@@ -9,6 +9,7 @@ Leur objectif est de permettre à tout élève, où qu’il soit, d’avoir acc�
 
 **Pages de l'application** (diagrammes de cas d'utilisation réalisés avec [draw.io](https://app.diagrams.net/))
 * [Inscription](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Inscription)
+* [Réinitialisation du mot de passe](https://github.com/melacod/MelanieKlein_10_22122021/wiki/R%C3%A9initialisation-du-mot-de-passe)
 * [Connexion](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Connexion)
 * [Tableau de bord](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Tableau-de-bord)
 * [Agenda](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Agenda)
