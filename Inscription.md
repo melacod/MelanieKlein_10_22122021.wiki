@@ -26,4 +26,4 @@ Etant donné que je suis sur l'email reçu après mon inscription pour valider m
 
 Quand je clique sur lien "Valider mon compte"
 
-Alors j'arrive sur la page de validation de compte content un bouton "Se connecter" et où on me signale que mon compte a maintenant validé
+Alors j'arrive sur la page de validation de compte content un bouton "Se connecter" et où on me signale que mon compte est maintenant validé
