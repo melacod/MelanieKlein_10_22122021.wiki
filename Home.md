@@ -8,6 +8,7 @@ Leur objectif est de permettre à tout élève, où qu’il soit, d’avoir acc�
 * [Maquette Learn@Home](https://www.figma.com/file/0dlyU7MYcflz3z5PDckJla/Learn%40Home?node-id=0%3A1)
 
 **Pages de l'application** (diagrammes de cas d'utilisation réalisés avec [draw.io](https://app.diagrams.net/))
+* [Inscription](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Inscription)
 * [Connexion](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Connexion)
 * [Tableau de bord](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Tableau-de-bord)
 * [Agenda](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Agenda)
