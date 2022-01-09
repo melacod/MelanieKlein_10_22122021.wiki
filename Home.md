@@ -9,3 +9,4 @@ Leur objectif est de permettre à tout élève, où qu’il soit, d’avoir acc�
 * [Connexion](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Connexion)
 * [Tableau de bord](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Tableau-de-bord)
 * [Agenda](https://github.com/melacod/MelanieKlein_10_22122021/wiki/Agenda)
+* [Tâches](https://github.com/melacod/MelanieKlein_10_22122021/wiki/T%C3%A2ches)
