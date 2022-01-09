@@ -10,16 +10,24 @@ Quand je clique sur le lien "Mot de passe oublié ?".
 
 Alors j'arrive sur la page de réinitialisation du mot de passe et je vois un formulaire contenant un champs "Adresse email"
 
-## En tant qu'utilisateur ("élève ou enseignant"), je demande une réinitialisation de mon mot de passe :
+## En tant qu'utilisateur ("élève ou enseignant"), je demande la réinitialisation de mon mot de passe :
 Etant donné que je suis sur la page de réinitialisation du mot de passe et que je vois un formulaire contenant un champs "Adresse email"
 
 Quand je saisis une adresse email au bon format et que je clique sur le bouton "Réinitialiser mot de passe".
 
 Alors on me signale que ma demande de réinitialisation de mot de passe a bien été prise en compte et qu'un mail contenant un lien pour réinitialiser mon mot de passe me sera transmis.
 
-## En tant qu'utilisateur ("élève ou enseignant"), je crée mon nouveau mot de passe :
+## En tant qu'utilisateur ("élève ou enseignant"), je valide la réinitialisation de mon nouveau mot de passe :
 Etant donné que je suis sur l'email de réinitialisation de mon mot de passe
 
 Quand je clique sur le lien "Réinitialiser mon mot de passe" dans l'email
 
-Alors j'arrive sur la page de réinitialisation de mot de passe avec un formulaire de saisie contenant les champs "Nouveau mot de passe", "Confirmer mot de passe"
+Alors j'arrive sur la page de réinitialisation de mot de passe avec un formulaire de saisie contenant les champs "Nouveau mot de passe", "Confirmer mot de passe" et un bouton "Valider"
+
+## En tant qu'utilisateur ("élève ou enseignant"), je change de nouveau mot de passe :
+Etant donné que je suis sur la page de réinitialisation de mot de passe avec un formulaire de saisie contenant les champs "Nouveau mot de passe", "Confirmer mot de passe"
+
+Quand je remplis correctement tous ces champs, et que j'appuie sur le bouton "Valider".
+
+Alors on me signale que mon mot de passe a été modifié et que je peux maintenant me connecter avec mon nouveau mot de passe, un bouton "Se connecter" est désormais affiché
+
