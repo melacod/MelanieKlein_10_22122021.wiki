@@ -15,7 +15,7 @@ Etant donné que je suis sur la page agenda
 
 Quand je clique sur la flèche à gauche ou à droite du mois en cours
 
-Alors le mois sélectionné change (moins 1 mois pour la flèche de gauche ou plus 1 mois pour la flèche de droite) et tous les évènements du nouveau mois sélectionné s'affichent
+Alors tous les événements du mois sélectionné s'affichent.
 
 ## En tant qu'utilisateur ("élève ou enseignant"), je veux créer un nouvel évènement :
 
@@ -23,7 +23,7 @@ Etant donné que je suis sur la page agenda
 
 Quand je clique sur le bouton "Créer un nouvel évènement"
 
-Alors une fenêtre modale apparait avec un formulaire (contenant les champs "Nom de l'évènement", "Date", "Heure", "Elèves concernés", "Commentaires") ainsi que deux boutons "Valider" et "Annuler"
+Alors une fenêtre modale apparait avec un formulaire (contenant les champs "Nom de l'évènement", "Date", "Heure", "Elèves concernés", "Commentaires") ainsi que deux boutons "Valider" et "Annuler".
 
 ## En tant qu'utilisateur ("élève ou enseignant"), je veux valider la création d'un nouvel évènement :
 
@@ -39,8 +39,9 @@ Etant donné que je suis sur la page agenda
 
 Quand je clique sur l'icône supprimer à droite du nom de l'évènement
 
-Alors l'évènement est supprimé et les participants sont avertis par email de la suppression de cet évènement
+Alors l'évènement est supprimé et les participants sont avertis par email de la suppression de cet évènement.
 
 # Cas d'utilisations
 
 ![Cas d'utilisations - Agenda](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/cas-d-utilisations_agenda.png)
+
