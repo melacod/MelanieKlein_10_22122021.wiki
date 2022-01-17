@@ -5,7 +5,7 @@ Page permettant à un utilisateur de se connecter à l'application.
 
 ## En tant qu'utilisateur ("élève ou enseignant"), je souhaite me connecter à l'application :
 
-Etant donné que je suis sur la page de connexion, je vois un formulaire (avec les champs "Adresse email" et "Mot de passe"), deux boutons ("Se connecter" et "Créer un compte") et un lien "Mot de passe oublié ?"
+Etant donné que je suis sur la page de connexion, je vois un formulaire (avec les champs "Adresse email" au bon format et "Mot de passe" au bon format ( c'est-à-dire 8 caractères minimum avec au moins 1 chiffre et un symbole), deux boutons ("Se connecter" et "Créer un compte") et un lien "Mot de passe oublié ?"
 
 Quand je remplis correctement les champs du formulaire ("Adresse email" et "Mot de passe") et que je clique sur le bouton "Valider"
 
