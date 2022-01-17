@@ -29,7 +29,7 @@ Alors j'arrive sur la page de réinitialisation de mot de passe avec un formulai
 
 ## En tant qu'utilisateur ("élève ou enseignant"), je change mon nouveau mot de passe :
 
-Etant donné que je suis sur la page de réinitialisation de mot de passe avec un formulaire de saisie contenant les champs "Nouveau mot de passe", "Confirmer mot de passe"
+Etant donné que je suis sur la page de réinitialisation de mot de passe avec un formulaire de saisie contenant les champs "Nouveau mot de passe", "Confirmer mot de passe" au bon format (c'est-à-dire 8 caractères minimum avec au moins 1 chiffre et un symbole) et ils doivent être identiques.
 
 Quand je remplis correctement tous ces champs, et que j'appuie sur le bouton "Valider".
 
