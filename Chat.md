@@ -7,7 +7,7 @@ Page permettant à l'utilisateur d'envoyer et de recevoir des messages d'autres 
 
 Etant donné que je suis sur la page chat
 
-Alors toutes mes conversations s'affichent à gauche dans la "Liste des conversations". Elles sont triées par dernier message reçu/envoyé le plus récent. Le nombre de nouveaux messages par conversation est affichée dans une info bulle à gauche de la conversation
+Alors toutes mes conversations s'affichent à gauche dans la "Liste des conversations". Elles sont triées par dernier message reçu/envoyé le plus récent. Le nombre de nouveaux messages par conversation est affichée dans une info bulle à gauche de la conversation et je vois la photo de mon interlocuteur en haut à droite.
 
 ## En tant qu'utilisateur ("élève ou enseignant"), je veux voir la liste des messages d'une conversation :
 
