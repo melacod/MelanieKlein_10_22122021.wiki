@@ -17,7 +17,15 @@ Quand je clique sur la flèche à gauche ou à droite du mois en cours
 
 Alors tous les événements du mois sélectionné s'affichent.
 
-## En tant qu'utilisateur ("élève ou enseignant"), je veux créer un nouvel évènement :
+## En tant qu'utilisateur ("élève ou enseignant"), je veux créer un nouvel évènement personnel :
+
+Etant donné que je suis sur la page agenda
+
+Quand je clique sur le bouton "Créer un nouvel évènement"
+
+Alors une fenêtre modale apparait avec un formulaire (contenant les champs "Nom de l'évènement", "Date", "Heure", "Commentaires") ainsi que deux boutons "Valider" et "Annuler".
+
+## En tant qu'enseignant, je veux créer un nouvel évènement pour un ou plusieurs élèves:
 
 Etant donné que je suis sur la page agenda
 
