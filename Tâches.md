@@ -9,13 +9,21 @@ Etant donné que je suis sur la page des tâches
 
 Alors toutes mes tâches sont affichées et triées des plus urgentes aux moins urgentes.
 
-## En tant qu'utilisateur ("élève ou enseignant"), je veux créer une nouvelle tâche :
+## En tant qu'utilisateur ("élève ou enseignant"), je veux créer une nouvelle tâche personnel :
 
 Etant donné que je suis sur la page des tâches
 
 Quand je clique sur le bouton "Créer une nouvelle tâche"
 
-Alors une fenêtre modale apparait avec un formulaire (contenant les champs "Nom de la tâche", "Date", "Elèves concernés", "Description") ainsi que deux boutons "Valider" et "Annuler"
+Alors une fenêtre modale apparait avec un formulaire (contenant les champs "Nom de la tâche", "Date", "Description") ainsi que deux boutons "Valider" et "Annuler"
+
+## En tant qu'enseignant, je veux créer une nouvelle tâche pour un ou plusieurs élèves :
+
+Etant donné que je suis sur la page des tâches
+
+Quand je clique sur le bouton "Créer une nouvelle tâche"
+
+Alors une fenêtre modale apparait avec un formulaire (contenant les champs "Nom de la tâche", "Date", "Description") ainsi que deux boutons "Valider" et "Annuler"
 
 ## En tant qu'utilisateur ("élève ou enseignant"), je veux valider la création d'une nouvelle tâche :
 
