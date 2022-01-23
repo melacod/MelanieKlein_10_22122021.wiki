@@ -23,7 +23,7 @@ Etant donné que je suis sur la page des tâches
 
 Quand je clique sur le bouton "Créer une nouvelle tâche"
 
-Alors une fenêtre modale apparait avec un formulaire (contenant les champs "Nom de la tâche", "Date", "Description") ainsi que deux boutons "Valider" et "Annuler"
+Alors une fenêtre modale apparait avec un formulaire (contenant les champs "Nom de la tâche", "Elèves concernés", "Date", "Description") ainsi que deux boutons "Valider" et "Annuler"
 
 ## En tant qu'utilisateur ("élève ou enseignant"), je veux valider la création d'une nouvelle tâche :
 
