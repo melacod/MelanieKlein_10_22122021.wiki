@@ -48,3 +48,7 @@ Etant donné que je suis sur la page des conversations
 Quand je clique sur le bouton supprimer à droite de la conversation
 
 Alors la conversation est supprimée de la "Liste de mes conversations"
+
+# Cas d'utilisations
+
+![Cas d'utilisations - Chat](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/cas-d-utilisations_chat.png)
