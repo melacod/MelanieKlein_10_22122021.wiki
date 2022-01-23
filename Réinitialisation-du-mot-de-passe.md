@@ -34,3 +34,7 @@ Etant donné que je suis sur la page de réinitialisation de mot de passe avec u
 Quand je remplis correctement tous ces champs, et que j'appuie sur le bouton "Valider".
 
 Alors on me signale que mon mot de passe a été modifié et que je peux maintenant me connecter avec mon nouveau mot de passe, un bouton "Se connecter" est désormais affiché
+
+# Cas d'utilisations
+
+![Cas d'utilisations - Réinitialisation mot de passe](https://github.com/melacod/MelanieKlein_10_22122021/blob/main/cas-d-utilisations_reinitialisation-mdp.png)
